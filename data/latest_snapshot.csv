@@ -1,9 +1,9 @@
 city,timestamp_utc,temperature_c,apparent_temperature_c,humidity_pct,wind_speed_kmh,precipitation_mm,weather_code,weather_description
-Cardiff,2026-11-28 15:53:21,11.5,9.2,91,16.6,0.2,53,Moderate drizzle
-Birmingham,2026-11-28 15:53:20,9.1,6.3,96,16.2,0.6,61,Slight rain
-Belfast,2026-11-28 15:53:21,8.8,7.1,96,8.3,0.7,63,Moderate rain
-Manchester,2026-11-28 15:53:21,8.4,4.0,92,25.2,0.3,55,Dense drizzle
-London,2026-11-28 15:53:20,7.8,4.6,94,16.6,0.1,51,Light drizzle
-Glasgow,2026-11-28 15:53:21,5.3,2.6,95,10.1,0.1,51,Light drizzle
-Leeds,2026-11-28 15:53:21,5.1,1.2,96,18.0,0.2,53,Moderate drizzle
-Edinburgh,2026-11-28 15:53:21,4.4,1.2,86,10.4,0.0,3,Overcast
+London,2026-11-29 00:09:00,10.4,9.8,97,4.3,0.0,3,Overcast
+Birmingham,2026-11-29 00:09:00,8.8,6.9,87,7.6,0.0,2,Partly cloudy
+Leeds,2026-11-29 00:09:00,7.8,5.6,89,7.9,0.0,1,Mainly clear
+Cardiff,2026-11-29 00:09:00,7.6,5.7,85,5.0,0.0,0,Clear sky
+Manchester,2026-11-29 00:09:00,7.4,5.6,91,5.8,0.0,2,Partly cloudy
+Belfast,2026-11-29 00:09:00,5.3,1.9,83,11.9,0.0,0,Clear sky
+Edinburgh,2026-11-29 00:09:00,5.2,2.6,90,7.6,0.0,0,Clear sky
+Glasgow,2026-11-29 00:09:00,5.1,2.4,91,8.3,0.0,1,Mainly clear
