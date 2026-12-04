@@ -1,9 +1,9 @@
 city,timestamp_utc,temperature_c,apparent_temperature_c,humidity_pct,wind_speed_kmh,precipitation_mm,weather_code,weather_description
-Cardiff,2026-12-02 03:46:15,13.1,11.6,96,15.8,0.7,63,Moderate rain
-London,2026-12-02 03:46:15,13.0,10.8,88,17.6,0.0,3,Overcast
-Birmingham,2026-12-02 03:46:15,12.9,10.3,94,22.3,0.1,51,Light drizzle
-Leeds,2026-12-02 03:46:15,10.5,8.5,92,12.2,0.1,53,Moderate drizzle
-Manchester,2026-12-02 03:46:15,9.0,7.1,87,7.6,0.3,55,Dense drizzle
-Belfast,2026-12-02 03:46:15,7.0,4.1,76,8.6,0.0,0,Clear sky
-Edinburgh,2026-12-02 03:46:15,6.6,3.9,84,9.4,0.0,1,Mainly clear
-Glasgow,2026-12-02 03:46:15,5.8,3.8,90,4.0,0.0,0,Clear sky
+London,2026-12-04 09:50:44,11.3,10.7,94,5.0,0.0,3,Overcast
+Cardiff,2026-12-04 09:50:44,9.3,7.2,88,9.7,0.0,3,Overcast
+Manchester,2026-12-04 09:50:44,8.8,7.5,88,4.0,0.0,3,Overcast
+Birmingham,2026-12-04 09:50:44,8.8,7.7,96,4.3,0.0,2,Partly cloudy
+Belfast,2026-12-04 09:50:44,7.1,5.9,95,1.4,0.0,3,Overcast
+Leeds,2026-12-04 09:50:45,6.8,5.5,100,2.9,0.0,45,Fog
+Glasgow,2026-12-04 09:50:44,3.8,0.8,88,8.3,0.0,3,Overcast
+Edinburgh,2026-12-04 09:50:44,1.5,-1.0,89,2.9,0.0,2,Partly cloudy
