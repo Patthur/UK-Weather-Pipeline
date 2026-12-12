@@ -1999,3 +1999,11 @@ timestamp_utc,city,temperature_c,apparent_temperature_c,humidity_pct,wind_speed_
 2026-12-10 23:39:53,Belfast,7.8,4.7,69,9.4,0.0,1,Mainly clear
 2026-12-10 23:39:53,Edinburgh,3.7,0.3,71,7.9,0.0,0,Clear sky
 2026-12-10 23:39:53,Leeds,6.0,2.7,77,10.4,0.0,3,Overcast
+2026-12-12 00:00:03,London,2.8,-0.2,73,4.7,0.0,0,Clear sky
+2026-12-12 00:00:03,Birmingham,2.3,-0.1,87,2.2,0.0,2,Partly cloudy
+2026-12-12 00:00:04,Manchester,1.5,-1.5,78,3.6,0.0,3,Overcast
+2026-12-12 00:00:04,Glasgow,0.6,-2.4,87,4.7,0.0,3,Overcast
+2026-12-12 00:00:04,Cardiff,8.1,6.3,82,4.7,0.0,3,Overcast
+2026-12-12 00:00:04,Belfast,5.3,3.0,86,4.3,0.0,3,Overcast
+2026-12-12 00:00:04,Edinburgh,-0.4,-3.5,81,3.6,0.0,3,Overcast
+2026-12-12 00:00:04,Leeds,0.8,-2.3,80,4.3,0.0,0,Clear sky
