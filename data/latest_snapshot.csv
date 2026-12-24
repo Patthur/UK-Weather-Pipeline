@@ -1,9 +1,9 @@
 city,timestamp_utc,temperature_c,apparent_temperature_c,humidity_pct,wind_speed_kmh,precipitation_mm,weather_code,weather_description
-Leeds,2026-12-23 23:36:28,12.6,8.9,76,22.0,0.0,2,Partly cloudy
-Manchester,2026-12-23 23:36:28,12.4,7.7,74,28.4,0.0,2,Partly cloudy
-Belfast,2026-12-23 23:36:28,12.3,8.3,78,24.5,0.0,3,Overcast
-London,2026-12-23 23:36:28,12.3,9.1,81,20.5,0.0,2,Partly cloudy
-Birmingham,2026-12-23 23:36:28,11.8,8.0,75,21.6,0.0,1,Mainly clear
-Cardiff,2026-12-23 23:36:28,11.8,8.7,88,21.6,0.0,3,Overcast
-Glasgow,2026-12-23 23:36:28,9.8,6.1,83,20.5,0.0,51,Light drizzle
-Edinburgh,2026-12-23 23:36:28,9.5,5.3,76,21.2,0.0,2,Partly cloudy
+Belfast,2026-12-24 14:31:05,13.8,10.8,86,23.8,0.0,3,Overcast
+Cardiff,2026-12-24 14:31:05,12.9,10.1,93,23.4,0.0,3,Overcast
+Manchester,2026-12-24 14:31:04,12.8,11.2,88,13.3,0.0,3,Overcast
+London,2026-12-24 14:31:04,12.7,10.3,84,16.9,0.0,3,Overcast
+Edinburgh,2026-12-24 14:31:05,12.6,9.4,89,23.8,0.0,3,Overcast
+Leeds,2026-12-24 14:31:05,12.3,10.9,91,11.9,0.1,51,Light drizzle
+Birmingham,2026-12-24 14:31:04,12.2,10.3,90,14.0,0.0,3,Overcast
+Glasgow,2026-12-24 14:31:05,12.1,8.6,94,26.3,0.0,51,Light drizzle
