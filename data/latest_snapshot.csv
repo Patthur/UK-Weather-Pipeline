@@ -1,9 +1,9 @@
 city,timestamp_utc,temperature_c,apparent_temperature_c,humidity_pct,wind_speed_kmh,precipitation_mm,weather_code,weather_description
-Edinburgh,2026-12-24 23:18:15,13.9,11.2,83,21.2,0.0,3,Overcast
-Belfast,2026-12-24 23:18:15,13.6,11.3,89,19.4,0.0,3,Overcast
-London,2026-12-24 23:18:14,13.4,11.0,80,16.6,0.0,3,Overcast
-Manchester,2026-12-24 23:18:15,13.0,10.9,85,15.5,0.0,3,Overcast
-Leeds,2026-12-24 23:18:16,12.9,10.4,87,18.7,0.0,3,Overcast
-Cardiff,2026-12-24 23:18:15,12.6,10.0,89,19.8,0.0,3,Overcast
-Birmingham,2026-12-24 23:18:15,12.4,10.2,84,14.8,0.0,3,Overcast
-Glasgow,2026-12-24 23:18:15,12.4,9.6,93,22.3,0.1,51,Light drizzle
+London,2026-12-25 14:24:27,13.8,11.7,77,14.8,0.0,2,Partly cloudy
+Leeds,2026-12-25 14:24:28,13.7,11.4,76,15.1,0.0,3,Overcast
+Manchester,2026-12-25 14:24:27,13.6,11.3,78,15.1,0.0,3,Overcast
+Cardiff,2026-12-25 14:24:28,13.1,10.7,86,18.0,0.0,3,Overcast
+Belfast,2026-12-25 14:24:28,13.0,11.3,90,14.4,0.0,3,Overcast
+Birmingham,2026-12-25 14:24:27,12.6,10.4,84,15.1,0.0,3,Overcast
+Glasgow,2026-12-25 14:24:28,11.3,9.1,94,15.8,0.0,3,Overcast
+Edinburgh,2026-12-25 14:24:28,8.7,7.7,97,3.6,0.0,3,Overcast
