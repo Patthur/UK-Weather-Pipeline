@@ -2199,3 +2199,11 @@ timestamp_utc,city,temperature_c,apparent_temperature_c,humidity_pct,wind_speed_
 2026-12-25 23:14:46,Belfast,10.3,8.9,92,8.3,0.1,53,Moderate drizzle
 2026-12-25 23:14:46,Edinburgh,9.7,8.5,92,5.8,0.0,51,Light drizzle
 2026-12-25 23:14:46,Leeds,13.3,10.8,83,18.4,0.0,3,Overcast
+2026-12-26 13:53:39,London,12.6,8.2,72,26.3,0.0,3,Overcast
+2026-12-26 13:53:39,Birmingham,9.5,4.8,84,26.6,0.4,61,Slight rain
+2026-12-26 13:53:39,Manchester,7.9,3.8,88,20.9,0.4,61,Slight rain
+2026-12-26 13:53:39,Glasgow,5.8,1.6,80,17.3,0.3,61,Slight rain
+2026-12-26 13:53:39,Cardiff,7.9,2.9,90,27.7,0.6,61,Slight rain
+2026-12-26 13:53:39,Belfast,7.1,2.6,72,18.4,0.0,0,Clear sky
+2026-12-26 13:53:39,Edinburgh,5.5,1.8,84,14.4,0.1,51,Light drizzle
+2026-12-26 13:53:39,Leeds,8.2,4.0,86,21.6,0.5,61,Slight rain
