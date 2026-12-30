@@ -1,9 +1,9 @@
 city,timestamp_utc,temperature_c,apparent_temperature_c,humidity_pct,wind_speed_kmh,precipitation_mm,weather_code,weather_description
-London,2026-12-30 00:00:24,11.2,7.4,80,22.0,0.0,3,Overcast
-Cardiff,2026-12-30 00:00:25,10.2,6.6,88,21.2,0.0,3,Overcast
-Birmingham,2026-12-30 00:00:25,9.7,6.2,75,16.9,0.0,2,Partly cloudy
-Manchester,2026-12-30 00:00:25,8.6,5.5,81,13.7,0.0,3,Overcast
-Leeds,2026-12-30 00:00:25,8.1,4.2,75,17.3,0.0,2,Partly cloudy
-Belfast,2026-12-30 00:00:25,5.9,1.8,76,15.8,0.1,51,Light drizzle
-Edinburgh,2026-12-30 00:00:25,5.0,0.9,84,16.6,0.3,55,Dense drizzle
-Glasgow,2026-12-30 00:00:25,4.8,0.2,84,19.8,0.0,51,Light drizzle
+London,2026-12-30 14:47:48,8.2,5.3,79,11.2,0.2,53,Moderate drizzle
+Birmingham,2026-12-30 14:47:48,7.1,3.0,70,16.2,0.0,51,Light drizzle
+Cardiff,2026-12-30 14:47:48,6.6,2.7,82,16.2,0.1,53,Moderate drizzle
+Leeds,2026-12-30 14:47:49,6.5,1.9,70,18.0,0.0,0,Clear sky
+Manchester,2026-12-30 14:47:48,6.5,3.3,80,11.2,0.0,51,Light drizzle
+Belfast,2026-12-30 14:47:48,4.8,0.3,77,17.3,0.0,3,Overcast
+Edinburgh,2026-12-30 14:47:48,3.9,-0.8,82,19.4,0.0,51,Light drizzle
+Glasgow,2026-12-30 14:47:48,3.5,-1.0,88,18.4,0.1,53,Moderate drizzle
