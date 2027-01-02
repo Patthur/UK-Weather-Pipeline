@@ -2303,3 +2303,11 @@ timestamp_utc,city,temperature_c,apparent_temperature_c,humidity_pct,wind_speed_
 2027-01-02 00:23:01,Belfast,3.0,-0.3,89,9.7,0.0,3,Overcast
 2027-01-02 00:23:01,Edinburgh,1.2,-2.4,81,8.6,0.0,0,Clear sky
 2027-01-02 00:23:02,Leeds,0.9,-3.3,87,13.3,0.0,0,Clear sky
+2027-01-02 14:10:48,London,4.3,0.5,69,10.8,0.0,3,Overcast
+2027-01-02 14:10:48,Birmingham,3.6,-0.5,76,13.0,0.0,0,Clear sky
+2027-01-02 14:10:49,Manchester,1.0,-1.6,92,3.2,0.0,2,Partly cloudy
+2027-01-02 14:10:49,Glasgow,3.2,-0.9,75,13.0,0.0,0,Clear sky
+2027-01-02 14:10:49,Cardiff,5.2,2.2,79,7.6,0.0,3,Overcast
+2027-01-02 14:10:49,Belfast,5.6,2.5,66,6.1,0.0,2,Partly cloudy
+2027-01-02 14:10:49,Edinburgh,3.0,-1.5,69,14.8,0.0,1,Mainly clear
+2027-01-02 14:10:49,Leeds,3.7,-0.2,72,11.2,0.0,3,Overcast
